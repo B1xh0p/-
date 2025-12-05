@@ -1,0 +1,20 @@
+# 论文自动排版系统 - 必要依赖（精简版）
+
+python-docx==1.1.2       # 核心：操作 Word 文档
+lxml==5.3.0              # 解析底层 XML
+Pillow==11.0.0           # 处理图片（python-docx 内部会用到）
+anthropic==0.39.0        # 如果要用 Claude 做结构识别（可选）
+
+# 下面这些当前代码没用到，需要的话以后再加
+# docx2python==3.5.0
+# python-docx-template==0.17.0
+# openai==1.54.4
+# langchain==0.3.7
+# langchain-anthropic==0.2.4
+# beautifulsoup4==4.12.3
+# requests==2.32.3
+# tqdm==4.66.5
+# olefile==0.47
+# pytest==8.3.3
+# black==24.10.0
+# flake8==7.1.1

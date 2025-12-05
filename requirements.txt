@@ -1,0 +1,41 @@
+# 论文自动排版系统 - Python依赖包
+
+# 核心库 - 文档处理
+python-docx==1.1.2    
+docx2python==3.5.0          # Word文档操作(核心)
+# docx2python==3.0.1              # 深度解析docx结构
+lxml==5.3.0                     # XML处理
+python-docx-template==0.17.0    # 模板填充(可选)
+
+# AI相关
+anthropic==0.39.0               # Claude API
+openai==1.54.4                  # OpenAI API(可选)
+langchain==0.3.7                # AI工作流(可选)
+langchain-anthropic==0.2.4      # Langchain Claude集成
+
+# 图片处理
+Pillow==11.0.0                  # 图片处理
+pdf2image==1.17.0               # PDF转图片(可选)
+
+# 公式处理
+sympy==1.13.1                   # 符号数学/LaTeX(可选)
+
+# 文档转换(可选)
+mammoth==1.8.0                  # HTML转换
+pypandoc==1.14                  # 格式转换(需要pandoc)
+
+# 辅助工具
+beautifulsoup4==4.12.3          # HTML解析
+requests==2.32.3                # HTTP请求
+tqdm==4.66.5                    # 进度条
+
+# OLE对象处理(可选,处理MathType)
+olefile==0.47                   # OLE文件解析
+
+# 开发工具
+pytest==8.3.3                   # 测试框架
+black==24.10.0                  # 代码格式化
+flake8==7.1.1                   # 代码检查
+
+# 如果需要Java桥接(复用现有Java代码)
+# JPype1==1.5.0                 # Python-Java桥接
